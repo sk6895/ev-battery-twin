@@ -218,3 +218,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large data and simulation files
+data/raw/*
+!data/raw/.gitkeep
+ansys/meshes/*
+ansys/cases/*
+!ansys/meshes/.gitkeep
+!ansys/cases/.gitkeep
+*.wbpj
+*.cas.h5
+*.dat.h5
+*.mat
+*.pkl
